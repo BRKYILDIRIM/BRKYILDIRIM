@@ -1,9 +1,11 @@
 <div align="center">
-  <img src="./yilbasi-banner.svg" alt="Yılbaşı teması" width="100%" />
+  <a href="https://brkyildirim.github.io/BRKYILDIRIM/">
+    <img src="https://img.shields.io/badge/✨_İnteraktif_Kod_Ağacını_Aç-0b6b52?style=for-the-badge" alt="İnteraktif kod ağacını aç" />
+  </a>
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1200&color=00F7FF&center=true&vCenter=true&width=900&repeat=false&lines=Python+%26+Oyun+Geli%C5%9Ftirme+%F0%9F%8E%AE" alt="Python ve oyun geliştirme" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1200&color=00F7FF&center=true&vCenter=true&width=900&repeat=false&lines=Python+%26+Oyun+Geliştirme+%F0%9F%8E%AE" alt="Python ve oyun geliştirme" />
 </div>
 
 <div align="center">
@@ -12,11 +14,11 @@
   <img src="https://img.shields.io/badge/API_Testing-2EA44F?style=for-the-badge&logo=postman&logoColor=white" alt="API Testleri" />
 </div>
 
-<h1 align="center">Merhaba, ben Burak YILDIRIM 👋</h1>
+# Merhaba, ben Burak YILDIRIM 👋
 
-<p align="center">
-  Python ve oyun geliştirme yolunda ilerleyen bir yazılım geliştirici adayıyım.
-</p>
+Python ve oyun geliştirme yolunda ilerleyen bir yazılım geliştirici adayıyım.
+
+> 🎄 Karakterlerden oluşan interaktif animasyonlu kod ağacını görmek için yukarıdaki butona tıklayabilirsin.
 
 ## Hakkımda
 
