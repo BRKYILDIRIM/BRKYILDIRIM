@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Merhaba%2C+ben+Burak+YILDIRIM+%F0%9F%91%8B;Python+%C3%B6%C4%9Freniyorum+%F0%9F%90%8D;Oyun+geli%C5%9Ftiriyorum+%F0%9F%8E%AE;Her+g%C3%BCn+%C3%BCretiyorum+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1200&color=00F7FF&center=true&vCenter=true&width=900&repeat=false&lines=Python+%26+Oyun+Geli%C5%9Ftirme+%F0%9F%8E%AE" alt="Python ve oyun geliştirme" />
 </div>
 
 <div align="center">
@@ -32,13 +32,6 @@
 ## Hedefim
 
 Python bilgimi geliştirerek kendi oyun projelerimi üretmek ve yazılım geliştirme alanında güçlü bir portföy oluşturmak.
-
-## GitHub İstatistiklerim
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=BRKYILDIRIM&show_icons=true&theme=tokyonight&hide_border=true&locale=tr" height="170" alt="GitHub istatistikleri" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BRKYILDIRIM&layout=compact&theme=tokyonight&hide_border=true&locale=tr" height="170" alt="En çok kullanılan diller" />
-</p>
 
 ---
 
