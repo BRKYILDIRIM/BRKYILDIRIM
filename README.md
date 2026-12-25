@@ -4,9 +4,7 @@
   </a>
 </div>
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1200&color=00F7FF&center=true&vCenter=true&width=900&repeat=false&lines=Python+%26+Oyun+Geliştirme+%F0%9F%8E%AE" alt="Python ve oyun geliştirme" />
-</div>
+<h2 align="center">🐍 Python &amp; Oyun Geliştirme 🎮</h2>
 
 <div align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
