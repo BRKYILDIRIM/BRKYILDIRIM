@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="Yılbaşı gecesi, ışıklı çam ağacı ve şehir silüeti">
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#07152f"/><stop offset="1" stop-color="#182b4d"/></linearGradient>
+  <linearGradient id="snow" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#b8d8ff"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="320" rx="18" fill="url(#sky)"/>
+<circle cx="1010" cy="65" r="34" fill="#fff4c2" opacity=".95"/>
+<g fill="#d9edff" opacity=".8">
+  <circle cx="80" cy="48" r="2"/><circle cx="170" cy="92" r="2"/><circle cx="290" cy="40" r="2"/><circle cx="420" cy="82" r="2"/><circle cx="560" cy="34" r="2"/><circle cx="680" cy="70" r="2"/><circle cx="790" cy="35" r="2"/><circle cx="900" cy="110" r="2"/><circle cx="1080" cy="120" r="2"/><circle cx="1150" cy="45" r="2"/>
+</g>
+<g fill="#eaf6ff" opacity=".9">
+  <circle cx="120" cy="10" r="3"><animate attributeName="cy" values="10;310" dur="7s" repeatCount="indefinite"/></circle>
+  <circle cx="250" cy="-20" r="2"><animate attributeName="cy" values="-20;310" dur="9s" repeatCount="indefinite"/></circle>
+  <circle cx="460" cy="5" r="3"><animate attributeName="cy" values="5;310" dur="8s" repeatCount="indefinite"/></circle>
+  <circle cx="720" cy="-10" r="2"><animate attributeName="cy" values="-10;310" dur="10s" repeatCount="indefinite"/></circle>
+  <circle cx="900" cy="0" r="3"><animate attributeName="cy" values="0;310" dur="7.5s" repeatCount="indefinite"/></circle>
+  <circle cx="1110" cy="-30" r="2"><animate attributeName="cy" values="-30;310" dur="8.5s" repeatCount="indefinite"/></circle>
+</g>
+<g fill="#0d1c34">
+  <path d="M0 245V185h45v60h18v-85h42v85h20v-48h55v48h22v-92h50v92h20v-65h40v65h25v-115h55v115h22v-54h50v54h20v-82h44v82h25v-45h52v45h18v-105h62v105h24v-68h46v68h20v-98h54v98h24v-55h46v55h20v-88h55v88h20v-60h45v60h20v-102h60v102h22v-52h52v52h20v-84h52v84h20v-60h45v60h20v-110h60v110h24v-70h55v70h35v75H0z"/>
+</g>
+<path d="M0 270 Q240 250 480 272 T960 270 T1200 272 V320H0Z" fill="url(#snow)"/>
+<g transform="translate(560 35)" filter="url(#glow)">
+  <path d="M70 0l9 23 25 1-20 16 7 25-21-13-21 13 7-25-20-16 25-1z" fill="#ffe36e"/>
+  <path d="M72 28L20 95h32L0 155h48L8 220h128l-40-65h48l-52-60h32z" fill="#0b6b52" stroke="#084b3a" stroke-width="4"/>
+  <rect x="59" y="218" width="26" height="35" rx="4" fill="#70452a"/>
+  <g>
+    <circle cx="35" cy="112" r="6" fill="#ff5577"><animate attributeName="opacity" values="1;.25;1" dur="1.2s" repeatCount="indefinite"/></circle>
+    <circle cx="94" cy="106" r="6" fill="#5ee7ff"><animate attributeName="opacity" values=".25;1;.25" dur="1.5s" repeatCount="indefinite"/></circle>
+    <circle cx="55" cy="165" r="6" fill="#ffd84d"><animate attributeName="opacity" values="1;.2;1" dur="1s" repeatCount="indefinite"/></circle>
+    <circle cx="112" cy="178" r="6" fill="#ff79c6"><animate attributeName="opacity" values=".2;1;.2" dur="1.3s" repeatCount="indefinite"/></circle>
+    <circle cx="30" cy="194" r="6" fill="#7dff8a"><animate attributeName="opacity" values="1;.25;1" dur="1.4s" repeatCount="indefinite"/></circle>
+  </g>
+</g>
+<text x="70" y="115" fill="#fff4c2" font-family="Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="4">MUTLU YILLAR</text>
+<text x="72" y="145" fill="#c9ddff" font-family="Arial, sans-serif" font-size="16">Python öğreniyor • Oyun geliştiriyor • Üretiyor</text>
+</svg>
