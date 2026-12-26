@@ -1,8 +1,4 @@
-<div align="center">
-  <a href="https://brkyildirim.github.io/BRKYILDIRIM/">
-    <img src="https://img.shields.io/badge/✨_İnteraktif_Kod_Ağacını_Aç-0b6b52?style=for-the-badge" alt="İnteraktif kod ağacını aç" />
-  </a>
-</div>
+
 
 <h2 align="center">🐍 Python &amp; Oyun Geliştirme 🎮</h2>
 
